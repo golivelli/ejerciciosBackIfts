@@ -1,0 +1,20 @@
+{
+  "name": "ejercicios-back",
+  "version": "1.0.0",
+  "description": "ejercicios-back",
+  "homepage": "https://github.com/golivelli/ejerciciosBackIfts#readme",
+  "bugs": {
+    "url": "https://github.com/golivelli/ejerciciosBackIfts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/golivelli/ejerciciosBackIfts.git"
+  },
+  "license": "ISC",
+  "author": "Geronimo Olivelli",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
